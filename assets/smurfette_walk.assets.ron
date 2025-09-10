@@ -1,0 +1,15 @@
+({
+    "player.image": File (
+        path: "sprites/smurfs/smurfette_walk2.png",
+    ),
+    "player.layout": TextureAtlasLayout (
+        tile_size_x: 130,
+        tile_size_y: 260,
+        columns: 8,
+        rows: 1,
+        padding_x: 0,
+        padding_y: 1,
+        offset_x: 1,
+        offset_y: 350,
+    ),
+})
